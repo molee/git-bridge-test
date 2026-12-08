@@ -1,11 +1,12 @@
 main {
     div {
         border: 1px solid black;
+
+        &.red {
+            background-color: red;
+        }
     }
 
-    .red {
-        background-color: red
-    }
     .blue {
         background-color: blue;
     }
