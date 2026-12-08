@@ -1,5 +1,7 @@
-main div {
-    border: 1px solid black;
+main {
+    div {
+        border: 1px solid black;
+    }
 
     .red {
         background-color: red
