@@ -6,20 +6,22 @@ main {
         &.red {
             background-color: red;
         }
+        &.blue {
+            background-color: blue;
+            color: white;
+        }
+        &.green {
+            background-color: green;
+            text-transform: uppercase;
+            font-weight: bold;
+            font-size: 2rem;
+        }
+        &.yellow {
+            background-color: yellow;
+        }
     }
 
-    .blue {
-        background-color: blue;
-    }
-    .green {
-        background-color: green;
-        text-transform: uppercase;
-        font-weight: bold;
-        font-size: 2rem;
-    }
-    .yellow {
-        background-color: yellow;
-    }
+    
 }
 
 
