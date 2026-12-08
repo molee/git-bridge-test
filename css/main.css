@@ -1,6 +1,7 @@
 main {
     div {
         border: 1px solid black;
+        margin-bottom: 1rem;
 
         &.red {
             background-color: red;
